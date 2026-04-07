@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Sina Abdollahi</h1>
 <h3 align="center">Frontend Developer</h3>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sina-abf&label=Profile%20views&color=0e75b6&style=flat" alt="sina-abf" /> </p>
+<p align="left"> <img src="https://komarev.com/ghpvc/?username=sinabdollahi&label=Profile%20views&color=0e75b6&style=flat" alt="sinabdollahi" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sina-abf" alt="sina-abf" /></a> </p>
+<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sinabdollahi" alt="sinabdollahi" /></a> </p>
 
 <p>
   I'm Sina Abdollahi, a Frontend Developer based in Iran. My passion lies in leveraging technology to solve complex problems and to be a successful developer.
@@ -31,8 +31,8 @@
     <img src="https://skillicons.dev/icons?i=git,docker" /><br/>
 </div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sina-abf&show_icons=true&locale=en&layout=compact" alt="sina-abf" /></p>
+<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sinabdollahi&show_icons=true&locale=en&layout=compact" alt="sinabdollahi" /></p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sina-abf&show_icons=true&locale=en" alt="sina-abf" /></p>
+<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sinabdollahi&show_icons=true&locale=en" alt="sinabdollahi" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sina-abf&" alt="sina-abf" /></p>
+<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sinabdollahi&" alt="sinabdollahi" /></p>
