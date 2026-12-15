@@ -1,38 +1,65 @@
-<h1 align="center">Hi 👋, I'm Sina Abdollahi</h1>
-<h3 align="center">Frontend Developer</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sinabdollahi&label=Profile%20views&color=0e75b6&style=flat" alt="sinabdollahi" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sinabdollahi" alt="sinabdollahi" /></a> </p>
-
-<p>
-  I'm Sina Abdollahi, a Frontend Developer based in Iran. My passion lies in leveraging technology to solve complex problems and to be a successful developer.
-</p>
-
- 💬 Ask me about **Git, Next, Getting into Software Engineering**
-
-<div align="center"> 
-  <a href="mailto:abf.sina@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://linkedin.com/in/sina-abdollahi" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-</div>
-
-
-<p align="left"> 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
 <div align="center">
-    <img src="https://skillicons.dev/icons?i=html,css,javascript,typescript,react,redux,nextjs,gatsby" /><br>
-    <img src="https://skillicons.dev/icons?i=tailwindcss,materialui,styledcomponents,sass" /><br/>
-    <img src="https://skillicons.dev/icons?i=jest,cypress,vitest" /><br/>
-    <img src="https://skillicons.dev/icons?i=webpack,vite" /><br/>
-    <img src="https://skillicons.dev/icons?i=git,docker" /><br/>
+
+<img src="assets/banner.svg" width="100%" alt="Sina Abdollahi — Senior Frontend Engineer · React · TypeScript · React Native" />
+
+<br/>
+
+<a href="https://linkedin.com/in/sina-abdollahi"><img src="https://img.shields.io/badge/LinkedIn-sina--abdollahi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:abf.sina@gmail.com"><img src="https://img.shields.io/badge/Email-abf.sina%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
 </div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sinabdollahi&show_icons=true&locale=en&layout=compact" alt="sinabdollahi" /></p>
+<br/>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sinabdollahi&show_icons=true&locale=en" alt="sinabdollahi" /></p>
+I'm a frontend engineer who cares about the parts users feel: speed, accessibility, and interfaces that don't break. I work across **React, TypeScript and React Native**, build design systems that whole teams ship on, and lean on tests to keep it all honest.
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sinabdollahi&" alt="sinabdollahi" /></p>
+**Currently:** Senior Software Engineer at **Toman Financial Solutions**.
+
+<br/>
+
+<img src="assets/impact.svg" width="100%" alt="Impact: bundle 29MB to 6MB, −45% render time, 18M+ users served, 99.6% crash-free" />
+
+<br/>
+
+## Featured work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<img src="assets/datepicker.svg" width="56" align="left" alt="" />
+
+### [react-native-ui-datepicker](https://github.com/farhoudshapouran/react-native-ui-datepicker)
+
+Customizable date picker for React Native on iOS, Android and Web: single, range and multiple modes, Jalali calendar, time zones, NativeWind.
+
+**Contributor with write access.** Merged a range-reset API and pluggable month/year selectors ([#251](https://github.com/farhoudshapouran/react-native-ui-datepicker/pull/251)) and Gregorian/Jalali range fixes ([#247](https://github.com/farhoudshapouran/react-native-ui-datepicker/pull/247)).
+
+[![Stars](https://img.shields.io/github/stars/farhoudshapouran/react-native-ui-datepicker?style=flat-square&logo=github&label=stars)](https://github.com/farhoudshapouran/react-native-ui-datepicker) [![npm downloads](https://img.shields.io/npm/dw/react-native-ui-datepicker?style=flat-square&logo=npm&label=downloads)](https://www.npmjs.com/package/react-native-ui-datepicker)
+
+</td>
+<td width="50%" valign="top">
+
+<img src="assets/exit-guard.png" width="56" align="left" alt="" />
+
+### [Exit Guard](https://github.com/sinabdollahi/Exit-Guard)
+
+A per-service, per-country VPN kill switch for the macOS menu bar. AI services reach the internet only through an exit country you allow; the moment that stops being true, their connections are cut.
+
+**Built solo** in Rust and Tauri, shipped as a downloadable `.dmg` for Apple Silicon Macs.
+
+[![Release](https://img.shields.io/github/v/release/sinabdollahi/Exit-Guard?style=flat-square&label=release)](https://github.com/sinabdollahi/Exit-Guard/releases/latest) ![Rust + Tauri](https://img.shields.io/badge/Rust%20%2B%20Tauri-orange?style=flat-square&logo=rust)
+
+</td>
+</tr>
+</table>
+
+## Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=react,typescript,nextjs,redux,tailwind" alt="React, TypeScript, Next.js, Redux, Tailwind CSS" /><br/>
+<img src="https://skillicons.dev/icons?i=jest,cypress,d3,graphql,vite,webpack" alt="Jest, Cypress, D3, GraphQL, Vite, Webpack" /><br/>
+<img src="https://skillicons.dev/icons?i=swift,python,django,rust,tauri" alt="Swift, Python, Django, Rust, Tauri" /><br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,git" alt="Docker, Kubernetes, Git" />
+
+</div>

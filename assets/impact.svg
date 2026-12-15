@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
+  <title id="title">Impact</title>
+  <desc id="desc">29MB to 6MB bundle size; 45% faster render time on a 4-million-product catalog; 18M+ users served; 99.6% crash-free mobile releases.</desc>
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#61dafb"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .tile { fill: #0f1629; stroke: #233154; }
+    .value { font: 800 44px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; letter-spacing: -1px; }
+    .label { font: 600 17px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #e6edf3; }
+    .sub { font: 500 14px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #7d8db5; }
+    .t { animation: rise 0.7s ease-out both; }
+    .t2 { animation-delay: 0.15s; } .t3 { animation-delay: 0.3s; } .t4 { animation-delay: 0.45s; }
+    @keyframes rise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+    @media (prefers-reduced-motion: reduce) { .t { animation: none; } }
+  </style>
+  <g class="t t1">
+    <rect class="tile" x="1" y="1" width="288" height="176" rx="16"/>
+    <text x="28" y="76" class="value" fill="url(#accent)">29→6 MB</text>
+    <text x="28" y="116" class="label">bundle size, −79%</text>
+    <text x="28" y="146" class="sub">Webpack → Vite migration</text>
+  </g>
+  <g class="t t2">
+    <rect class="tile" x="304" y="1" width="288" height="176" rx="16"/>
+    <text x="331" y="76" class="value" fill="url(#accent)">−45%</text>
+    <text x="331" y="116" class="label">render time</text>
+    <text x="331" y="146" class="sub">4M-product catalog</text>
+  </g>
+  <g class="t t3">
+    <rect class="tile" x="607" y="1" width="288" height="176" rx="16"/>
+    <text x="634" y="76" class="value" fill="url(#accent)">18M+</text>
+    <text x="634" y="116" class="label">users served</text>
+    <text x="634" y="146" class="sub">payments across 17 banks</text>
+  </g>
+  <g class="t t4">
+    <rect class="tile" x="910" y="1" width="288" height="176" rx="16"/>
+    <text x="937" y="76" class="value" fill="url(#accent)">99.6%</text>
+    <text x="937" y="116" class="label">crash-free</text>
+    <text x="937" y="146" class="sub">14 React Native releases</text>
+  </g>
+</svg>
