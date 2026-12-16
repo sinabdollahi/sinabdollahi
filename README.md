@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://linkedin.com/in/sina-abdollahi"><img src="https://img.shields.io/badge/LinkedIn-sina--abdollahi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:abf.sina@gmail.com"><img src="https://img.shields.io/badge/Email-abf.sina%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://sinabdollahi.github.io"><img src="https://img.shields.io/badge/Website-sinabdollahi.github.io-0b0b0c?style=for-the-badge&logo=astro&logoColor=white" alt="Website" /></a>&nbsp;<a href="https://linkedin.com/in/sina-abdollahi"><img src="https://img.shields.io/badge/LinkedIn-sina--abdollahi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;<a href="mailto:abf.sina@gmail.com"><img src="https://img.shields.io/badge/Email-abf.sina%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -51,13 +51,24 @@ A per-service, per-country VPN kill switch for the macOS menu bar. AI services r
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [sinabdollahi.github.io](https://sinabdollahi.github.io)
+
+My personal site, designed and built from scratch. A hand-written WebGL shader paints the calm silk background, sections rise and settle as you scroll, and the whole page ships as static HTML from **Astro** with no UI framework on the client. Source: [sinabdollahi.github.io](https://github.com/sinabdollahi/sinabdollahi.github.io).
+
+<a href="https://sinabdollahi.github.io"><img src="assets/site-preview.png" width="100%" alt="Preview of sinabdollahi.github.io: Sina Abdollahi, I build fast, calm interfaces people trust and teams can build on." /></a>
+
+</td>
+</tr>
 </table>
 
 ## Tech stack
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=react,typescript,nextjs,redux,tailwind" alt="React, TypeScript, Next.js, Redux, Tailwind CSS" /><br/>
+<img src="https://skillicons.dev/icons?i=react,typescript,nextjs,astro,redux,tailwind" alt="React, TypeScript, Next.js, Astro, Redux, Tailwind CSS" /><br/>
 <img src="https://skillicons.dev/icons?i=jest,cypress,d3,graphql,vite,webpack" alt="Jest, Cypress, D3, GraphQL, Vite, Webpack" /><br/>
 <img src="https://skillicons.dev/icons?i=swift,python,django,rust,tauri" alt="Swift, Python, Django, Rust, Tauri" /><br/>
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,git" alt="Docker, Kubernetes, Git" />
