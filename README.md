@@ -22,6 +22,20 @@ I'm a frontend engineer who cares about the parts users feel: speed, accessibili
 
 ## Featured work
 
+<a href="https://sinabdollahi.github.io"><img src="assets/site-card.svg" width="100%" alt="sinabdollahi.github.io: Sina Abdollahi, with rotating statements such as: I build fast, calm interfaces people trust and teams can build on." /></a>
+
+<p align="center">
+<b><a href="https://sinabdollahi.github.io">sinabdollahi.github.io</a></b> &nbsp;·&nbsp; my corner of the web, designed and built from a blank canvas.
+</p>
+
+<div align="center">
+
+`silk background` hand-written GLSL &nbsp;·&nbsp; `motion` custom scroll choreography &nbsp;·&nbsp; `ships as` static HTML from Astro, zero client framework &nbsp;·&nbsp; [source →](https://github.com/sinabdollahi/sinabdollahi.github.io)
+
+</div>
+
+<br/>
+
 <table>
 <tr>
 <td width="50%" valign="top">
@@ -48,17 +62,6 @@ A per-service, per-country VPN kill switch for the macOS menu bar. AI services r
 **Built solo** in Rust and Tauri, shipped as a downloadable `.dmg` for Apple Silicon Macs.
 
 [![Release](https://img.shields.io/github/v/release/sinabdollahi/Exit-Guard?style=flat-square&label=release)](https://github.com/sinabdollahi/Exit-Guard/releases/latest) ![Rust + Tauri](https://img.shields.io/badge/Rust%20%2B%20Tauri-orange?style=flat-square&logo=rust)
-
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-
-### [sinabdollahi.github.io](https://sinabdollahi.github.io)
-
-My personal site, designed and built from scratch. A hand-written WebGL shader paints the calm silk background, sections rise and settle as you scroll, and the whole page ships as static HTML from **Astro** with no UI framework on the client. Source: [sinabdollahi.github.io](https://github.com/sinabdollahi/sinabdollahi.github.io).
-
-<a href="https://sinabdollahi.github.io"><img src="assets/site-preview.png" width="100%" alt="Preview of sinabdollahi.github.io: Sina Abdollahi, I build fast, calm interfaces people trust and teams can build on." /></a>
 
 </td>
 </tr>
