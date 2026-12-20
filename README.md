@@ -65,6 +65,21 @@ A per-service, per-country VPN kill switch for the macOS menu bar. AI services r
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+<img src="assets/wortschatz.png" width="56" align="left" alt="" />
+
+### [Wortschatz](https://github.com/sinabdollahi/wortschatz)
+
+An offline German dictionary and vocabulary trainer I built while studying for my B1 and B2 exams: English, German and Persian meanings, textbook lesson word lists from A1 to B2, and spaced-repetition practice.
+
+**One Python data pipeline, two apps:** a SwiftUI iOS app and a Preact PWA that runs the whole dictionary in the browser with SQLite-WASM. Persian meanings appear only when two independent sources agree.
+
+![SwiftUI](https://img.shields.io/badge/SwiftUI-iOS%2017-F05138?style=flat-square&logo=swift&logoColor=white) ![Preact + SQLite-WASM](https://img.shields.io/badge/Preact%20%2B%20SQLite--WASM-673AB8?style=flat-square&logo=preact&logoColor=white) ![Python](https://img.shields.io/badge/Python-stdlib%20pipeline-3776AB?style=flat-square&logo=python&logoColor=white)
+
+</td>
+</tr>
 </table>
 
 ## Tech stack
@@ -73,7 +88,7 @@ A per-service, per-country VPN kill switch for the macOS menu bar. AI services r
 
 <img src="https://skillicons.dev/icons?i=react,typescript,nextjs,astro,redux,tailwind" alt="React, TypeScript, Next.js, Astro, Redux, Tailwind CSS" /><br/>
 <img src="https://skillicons.dev/icons?i=jest,cypress,d3,graphql,vite,webpack" alt="Jest, Cypress, D3, GraphQL, Vite, Webpack" /><br/>
-<img src="https://skillicons.dev/icons?i=swift,python,django,rust,tauri" alt="Swift, Python, Django, Rust, Tauri" /><br/>
+<img src="https://skillicons.dev/icons?i=swift,python,django,rust,tauri,sqlite" alt="Swift, Python, Django, Rust, Tauri, SQLite" /><br/>
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,git" alt="Docker, Kubernetes, Git" />
 
 </div>
